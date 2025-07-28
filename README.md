@@ -137,15 +137,5 @@ Let’s build the future together. Drop a mail or raise an issue!
 
 ---
 
-```
 
----
-
-Would you like this as a `.md` file to directly upload to GitHub?
-
-And should I help you:
-- Add this as the `README.md` of your [`win-alpha`](https://github.com/chilkotiKartik/win-alpha) repo?
-- Create matching README files for your other major platforms too?
-
-Let me know — I’ll wrap them all up neatly for you!
 ```
