@@ -1,141 +1,63 @@
-Great! Let’s craft a **complete and polished `README.md`** for your major project hosted at:
-👉 [https://win-alpha.vercel.app/](https://win-alpha.vercel.app/)
+<div align="center">
 
-We’ll treat this as a **flagship project** — bold, innovative, and beautifully designed — and present all its features, vision, and stack in a single file. Here's the full Markdown content:
+# 🤝 Collab-Sphere X (`win`)
 
----
+**Build. Learn. Collaborate. Get Recognized — an interactive developer community, hackathon hub, and mentorship platform.**
 
-```markdown
-# 🏆 WIN Alpha — The Next-Level Youth & Innovation Network
+[![Live Demo](https://img.shields.io/badge/Live_Demo-win--alpha.vercel.app-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://win-alpha.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-15.2-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 
-🌐 [Live Website](https://win-alpha.vercel.app/)  
-📦 Version: 1.0  
-🎨 Status: Ongoing Development  
-👨‍💻 Built by: [Kartik Chilkoti](https://github.com/chilkotiKartik)
-
----
-
-## 🚀 Overview
-
-**WIN Alpha** (short for *World Innovation Network Alpha*) is a highly interactive, beautifully crafted platform designed to **empower youth, showcase talent, host innovation challenges, and inspire global impact**.
-
-Built with a passion for excellence and front-end finesse, it is not just a website — it’s an experience. From elegant hero sections to animated transitions and responsive layouts, every element reflects creativity and clarity.
+</div>
 
 ---
+
+## 📌 Overview
+
+**Collab-Sphere X** brings builders, mentors, and hackathon teams together in one interactive workspace. It combines project discovery, smart teammate matchmaking, an in-browser code editor, XP gamification, and curated learning tracks.
 
 ## ✨ Key Features
 
-- 🎯 **Mission-Centric Design**: Inspires action and innovation among youth and changemakers.
-- 🧠 **Sections for Visionaries**: Clear calls to action, dynamic layout, and powerful copy.
-- 💫 **Animations**: Smooth transitions and framer-motion based effects.
-- 🖥️ **Responsive UI**: Optimized for mobile, tablet, and desktop views.
-- 🌈 **Vibrant UI**: TailwindCSS-powered beautiful gradients, blur effects, and glassmorphism.
-- 🔗 **Links to Other Ecosystem Projects** like `Ignite`, `Kisan`, and more.
+- **Builder Workspace (`/dashboard`):** Personalized overview with XP tracking (`XPSystem`), notifications, and smart guide (`EnhancedSmartGuide`).
+- **Hackathons & Matchmaking (`/hackathons`):** Discover upcoming hackathons and pair with teammates using `SmartMatchmaking`.
+- **Interactive Learning (`/learn`):** Practice directly in the integrated `CodeEditor`.
+- **Mentorship & Projects (`/mentors`, `/projects`):** Connect with mentors and showcase community builds (`ProjectDiscovery`).
+- **Dynamic Visuals:** `HeroAnimation`, `MatrixAnimation`, collapsible sidebar navigation, and Radix UI components.
 
----
+## 🗺️ Routes
 
-## 🖼️ Screenshots
+| Route | Purpose |
+|---|---|
+| `/` | Landing showcase with hero & matrix animations, project discovery, and matchmaking |
+| `/dashboard` | User workspace, XP progress, and activity |
+| `/hackathons` | Hackathon listings and team formation |
+| `/learn` | Guided learning modules and interactive editor |
+| `/mentors` | Mentor directory and guidance |
+| `/projects` | Community projects gallery |
 
-> *(Insert your screenshots here — e.g., landing page, mobile view, animations etc.)*
-
----
-
-## 🛠️ Tech Stack
-
-| Technology         | Purpose                             |
-|--------------------|-------------------------------------|
-| **React.js**        | Frontend framework                  |
-| **Vite**            | Fast build tool                     |
-| **Tailwind CSS**    | Styling with utility-first classes |
-| **Framer Motion**   | Smooth animations                   |
-| **Vercel**          | Deployment & Hosting                |
-
----
-
-## 📂 Folder Structure
-
-```
-
-win-alpha/
-│
-├── public/               # Static files and assets
-├── src/
-│   ├── components/       # Modular React components
-│   ├── pages/            # Page structure (e.g. Home)
-│   ├── App.jsx           # Main app
-│   └── main.jsx          # Entry point
-├── tailwind.config.js
-├── vite.config.js
-└── package.json
-
-````
-
----
-
-## ⚙️ Getting Started Locally
+## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/chilkotiKartik/win-alpha.git
-cd win-alpha
-
-# Install dependencies
-npm install
-
-# Start local dev server
-npm run dev
-````
-
----
-
-## 🎯 Vision Behind WIN Alpha
-
-> **"Create a world where youth lead the change, not wait for it."**
-
-This platform aims to:
-
-* 💡 Showcase global youth innovation
-* 🚀 Launch community and startup ideas
-* 🏁 Host and manage future-ready challenges
-* 🌱 Inspire sustainable impact and tech-for-good
-
----
-
-## 📌 Future Enhancements
-
-* 🔐 Admin dashboard and content management
-* 📬 Contact form and dynamic pages
-* 🧠 AI-powered mentor/idea suggestion bot
-* 🌍 Multilingual support
-* 🧩 Integration with other Kartik-led projects (`Ignite`, `Kisan`, `EduBridge AI`, etc.)
-
----
-
-## 🙋‍♂️ About the Creator
-
-**Kartik Chilkoti** — Tech-for-good enthusiast, full-stack developer, and builder of community-centered innovation platforms.
-
-* 🌐 [Portfolio](https://kartikchilkoti.in)
-* 🐙 [GitHub](https://github.com/chilkotiKartik)
-
----
-
-## 📃 License
-
-```
-© 2025 Kartik Chilkoti — All Rights Reserved
-
-This project is open to contributions and forks under the MIT License.
-Please credit the original author when used publicly.
+pnpm install        # or npm install
+pnpm dev            # http://localhost:3000
 ```
 
----
+Production build:
 
-## 🤝 Want to Collaborate?
+```bash
+pnpm build && pnpm start
+```
 
-If you're passionate about empowering communities, innovation, and technology —
-Let’s build the future together. Drop a mail or raise an issue!
+## 📂 Project Structure
 
----
-
-
+```text
+.
+├── app/            # Next.js App Router pages (dashboard, hackathons, learn, mentors, projects)
+├── components/     # HeroAnimation, SmartMatchmaking, XPSystem, CodeEditor, AppSidebar
+├── hooks/          # Custom React hooks
+├── lib/            # Shared utilities
+├── public/         # Static assets
+└── styles/         # Global CSS & Tailwind setup
 ```
